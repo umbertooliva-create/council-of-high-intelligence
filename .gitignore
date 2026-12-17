@@ -43,7 +43,9 @@ htmlcov/
 # Local agent and workflow state
 .devgod/
 .gstack/
-.claude/
+.claude/*
+!.claude/skills/
+!.claude/agents/
 .codex/
 .gemini/
 .opencode/
